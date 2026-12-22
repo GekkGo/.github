@@ -48,7 +48,7 @@ We see potential commercial opportunities in consumer mobility services, relevan
 
 ## Meet the team
 
-GekkGo is a student-led mobility initiative based in Dubai, UAE, created by **Faseeh Padinjarathil** and **Brian Jose**. We are building across mobile, web and applied AI with a shared focus on better everyday journeys.
+GekkGo is a mobility technology brand based in Dubai, UAE, created by **Faseeh Padinjarathil** and **Brian Jose**. We are building across mobile, web and applied AI with a shared focus on better everyday journeys.
 
 We welcome conversations with prospective investors, mobility partners and pilot collaborators. Connect through our [website](https://gekkgo.com/) or with [Faseeh on GitHub](https://github.com/faseehfawaz).
 
