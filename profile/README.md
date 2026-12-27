@@ -2,7 +2,8 @@
 
 <p align="center">
   <a href="https://maps.gekkgo.com/"><strong>Explore GekkGo Maps</strong></a> &nbsp; · &nbsp;
-  <a href="https://gekkgo.com/"><strong>Visit our website</strong></a>
+  <a href="https://gekkgo.com/"><strong>Visit our website</strong></a> &nbsp; · &nbsp;
+  <a href="https://zero.gekkgo.com/"><strong>GekkZero (open source)</strong></a>
 </p>
 
 ## Intelligent navigation for the real world
@@ -30,6 +31,7 @@ Estimates and road alerts depend on available data and are being refined through
 | Platform | Development stage |
 | :--- | :--- |
 | **GekkGo Maps** | Live browser-based route planning at [maps.gekkgo.com](https://maps.gekkgo.com/). |
+| **GekkZero** | Open-source, spoof-resistant positioning engine in Rust — [zero.gekkgo.com](https://zero.gekkgo.com/) · [GitHub](https://github.com/GekkGo/gekkzero). |
 | **iOS** | Working native application under private development and testing. |
 | **Android** | Working native application under private development and testing. |
 | **In-car and wearable experiences** | Planned and subject to platform support and approval. |
